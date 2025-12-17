@@ -1,0 +1,1 @@
+export const todo = ['go to school','eat morgi','deep sleep'];
